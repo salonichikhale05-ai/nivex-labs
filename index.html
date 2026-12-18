@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nivex Labs — Software, AI &amp; Automation Agency</title>
+    <meta
+      name="description"
+      content="Nivex Labs is a full-service software and AI agency. We design and build web products, backend systems, cloud infrastructure, data platforms and AI automations — with strategy, UX and engineering under one roof."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#07070B" id="theme-color-meta" />
+    <meta property="og:title" content="Nivex Labs — Software, AI &amp; Automation Agency" />
+    <meta
+      property="og:description"
+      content="Full-service software, AI and automation. Strategy, design and engineering for web products, cloud platforms, data systems and AI-powered operations."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nivexlabs.ai" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      (function () {
+        var root = document.documentElement;
+        try {
+          var saved = localStorage.getItem('nivex-theme');
+          if (saved === 'light' || saved === 'dark') root.dataset.theme = saved;
+        } catch (e) {}
+        try {
+          if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) root.classList.add('reduce-motion');
+        } catch (e) {}
+        root.classList.add('js');
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Nivex Labs",
+        "description": "Full-service software and AI agency designing and building web products, backend systems, cloud infrastructure, data platforms and AI automations.",
+        "slogan": "Software, AI and automation under one roof.",
+        "url": "https://nivexlabs.ai",
+        "email": "info@nivexlabs.ai",
+        "areaServed": "Worldwide",
+        "knowsAbout": [
+          "Software Engineering",
+          "AI Engineering",
+          "AI Automation",
+          "Web & Product",
+          "UX/UI Design",
+          "Cloud Architecture",
+          "Data Engineering"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/nivex-labs/",
+          "https://github.com/nivex-labs"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
