@@ -10,7 +10,7 @@ import { Icon } from '../components/ui/Icon';
 
 export default function Industries() {
   useSEO({
-    title: 'Industries',
+    title: 'Software & AI Solutions by Industry',
     description:
       'Software, AI and automation for healthcare, finance, e-commerce, real estate, logistics, professional services, SaaS, education, manufacturing, HR, legal and insurance teams.',
     path: '/industries',

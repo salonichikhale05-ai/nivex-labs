@@ -22,32 +22,17 @@ main:focus {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
   color: var(--ink);
 }
-.brand-mark {
-  width: 34px;
-  height: 34px;
+.brand-logo {
+  display: block;
+  width: auto;
+  height: 31px;
   flex-shrink: 0;
-  filter: drop-shadow(0 4px 12px rgba(109, 40, 217, 0.35));
+  filter: drop-shadow(0 4px 12px rgba(109, 40, 217, 0.22));
 }
-.brand-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1;
-}
-.brand-name {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.02rem;
-  letter-spacing: 0.1em;
-}
-.brand-sub {
-  font-family: var(--font-mono);
-  font-size: 0.5rem;
-  letter-spacing: 0.2em;
-  color: var(--ink-3);
-  margin-top: 0.32rem;
+.brand--compact .brand-logo {
+  height: 26px;
 }
 
 /* ---------- Small motion helpers ---------- */
@@ -257,6 +242,12 @@ main:focus {
   }
 }
 @media (max-width: 600px) {
+  .brand-logo {
+    height: 27px;
+  }
+  .footer-logo .brand-logo {
+    height: 36px;
+  }
   .theme-toggle {
     width: 40px;
     padding: 0;
@@ -468,8 +459,8 @@ main:focus {
 .boot .brand {
   color: #f2efe9;
 }
-.boot .brand-sub {
-  color: rgba(242, 239, 233, 0.46);
+.boot .brand-logo {
+  height: 28px;
 }
 .boot-top {
   display: flex;
@@ -609,6 +600,9 @@ main:focus {
   display: inline-flex;
   margin-bottom: 1.2rem;
   border-radius: 10px;
+}
+.footer-logo .brand-logo {
+  height: 42px;
 }
 .footer-brand p {
   color: #b7b0c6;

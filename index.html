@@ -3,23 +3,37 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nivex Labs — Software, AI &amp; Automation Agency</title>
+    <title>Nivex Labs — Full-Service Software, AI &amp; Automation Agency</title>
     <meta
       name="description"
-      content="Nivex Labs is a full-service software and AI agency. We design and build web products, backend systems, cloud infrastructure, data platforms and AI automations — with strategy, UX and engineering under one roof."
+      content="Nivex Labs is a full-service software and AI agency. We design, build and run web products, backend systems, cloud infrastructure, data platforms and AI automations — strategy, UX and engineering under one roof."
     />
+    <meta name="author" content="Nivex Labs" />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#07070B" id="theme-color-meta" />
-    <meta property="og:title" content="Nivex Labs — Software, AI &amp; Automation Agency" />
+    <link rel="canonical" href="https://nivexlabs.com/" />
+    <meta property="og:site_name" content="Nivex Labs" />
+    <meta property="og:title" content="Nivex Labs — Full-Service Software, AI &amp; Automation Agency" />
     <meta
       property="og:description"
       content="Full-service software, AI and automation. Strategy, design and engineering for web products, cloud platforms, data systems and AI-powered operations."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://nivexlabs.ai" />
+    <meta property="og:url" content="https://nivexlabs.com/" />
+    <meta property="og:image" content="https://nivexlabs.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Nivex Labs — software, AI and automation under one roof" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <meta name="twitter:title" content="Nivex Labs — Full-Service Software, AI &amp; Automation Agency" />
+    <meta
+      name="twitter:description"
+      content="Full-service software, AI and automation. Strategy, design and engineering for web products, cloud platforms, data systems and AI-powered operations."
+    />
+    <meta name="twitter:image" content="https://nivexlabs.com/og-image.png" />
+    <link rel="icon" type="image/png" sizes="128x128" href="/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin />
@@ -39,25 +53,41 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "Nivex Labs",
-        "description": "Full-service software and AI agency designing and building web products, backend systems, cloud infrastructure, data platforms and AI automations.",
-        "slogan": "Software, AI and automation under one roof.",
-        "url": "https://nivexlabs.ai",
-        "email": "info@nivexlabs.ai",
-        "areaServed": "Worldwide",
-        "knowsAbout": [
-          "Software Engineering",
-          "AI Engineering",
-          "AI Automation",
-          "Web & Product",
-          "UX/UI Design",
-          "Cloud Architecture",
-          "Data Engineering"
-        ],
-        "sameAs": [
-          "https://www.linkedin.com/company/nivex-labs/",
-          "https://github.com/nivex-labs"
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://nivexlabs.com/#organization",
+            "name": "Nivex Labs",
+            "description": "Full-service software and AI agency designing and building web products, backend systems, cloud infrastructure, data platforms and AI automations.",
+            "slogan": "Software, AI and automation under one roof.",
+            "url": "https://nivexlabs.com",
+            "logo": "https://nivexlabs.com/nivex-labs-logo.svg",
+            "image": "https://nivexlabs.com/og-image.png",
+            "email": "info@nivexlabs.com",
+            "areaServed": "Worldwide",
+            "knowsAbout": [
+              "Software Engineering",
+              "AI Engineering",
+              "AI Automation",
+              "Web & Product",
+              "UX/UI Design",
+              "Cloud Architecture",
+              "Data Engineering"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/company/nivex-labs/",
+              "https://github.com/nivex-labs"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://nivexlabs.com/#website",
+            "name": "Nivex Labs",
+            "url": "https://nivexlabs.com",
+            "description": "Software, AI and automation under one roof.",
+            "publisher": { "@id": "https://nivexlabs.com/#organization" },
+            "inLanguage": "en"
+          }
         ]
       }
     </script>

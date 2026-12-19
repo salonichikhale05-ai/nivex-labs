@@ -8,9 +8,9 @@ import { Topline } from '../components/ui/primitives';
 
 export default function Services() {
   useSEO({
-    title: 'Services',
+    title: 'Software, AI & Automation Services',
     description:
-      'Full-service software, AI and automation: custom software, AI engineering, AI automation, web products, UX/UI design, cloud architecture and data engineering.',
+      'Full-service software, AI and automation services: custom software, AI engineering, AI automation, web products, UX/UI design, cloud architecture and data engineering.',
     path: '/services',
   });
 
