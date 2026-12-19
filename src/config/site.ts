@@ -4,8 +4,10 @@ export const siteConfig = {
   tagline: 'Software, AI and automation under one roof.',
   description:
     'Nivex Labs is a full-service software and AI agency. We design, build and run web products, backend systems, cloud infrastructure, data platforms and AI automations for ambitious teams.',
-  url: 'https://nivexlabs.ai',
-  email: 'info@nivexlabs.ai',
+  url: 'https://nivexlabs.com',
+  email: 'info@nivexlabs.com',
+  logo: '/nivex-labs-logo.svg',
+  ogImage: '/og-image.png',
   socials: {
     linkedin: 'https://www.linkedin.com/company/nivex-labs/',
     github: 'https://github.com/nivex-labs',

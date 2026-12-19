@@ -24,7 +24,7 @@ const nextSteps = [
 
 export default function Contact() {
   useSEO({
-    title: 'Contact',
+    title: 'Contact Our Software & AI Agency',
     description:
       'Tell Nivex Labs what you want to build, fix or automate. Share the project, workflow, tools and constraints — we usually reply within two business days.',
     path: '/contact',

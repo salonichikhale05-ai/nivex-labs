@@ -1,30 +1,16 @@
 import { useId } from 'react';
 
-export function LogoMark({ className = '' }: { className?: string }) {
-  return (
-    <svg className={className} viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-      <circle cx="20" cy="20" r="19" fill="#6D28D9" />
-      <path
-        d="M13.2 27V13l13.6 14.2V13"
-        fill="none"
-        stroke="#F4F1EA"
-        strokeWidth="2.7"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      <circle cx="30.8" cy="10.2" r="3.5" fill="#C6E85C" />
-    </svg>
-  );
-}
-
 export function Brand({ compact = false }: { compact?: boolean }) {
   return (
-    <span className={`brand ${compact ? 'brand--compact' : ''}`}>
-      <LogoMark className="brand-mark" />
-      <span className="brand-text">
-        <span className="brand-name">NIVEX</span>
-        {!compact && <span className="brand-sub">SOFTWARE · AI · AUTOMATION</span>}
-      </span>
+    <span className={`brand ${compact ? 'brand--compact' : ''}`.trim()}>
+      <img
+        className="brand-logo"
+        src="/nivex-labs-logo.svg"
+        alt="Nivex Labs"
+        width="163"
+        height="45"
+        decoding="async"
+      />
     </span>
   );
 }

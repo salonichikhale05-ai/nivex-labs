@@ -9,7 +9,9 @@ import { useReducedMotion } from '../../hooks/hooks';
 const columns = [
   {
     title: 'Explore',
-    links: primaryNav.filter((l) => ['/services', '/solutions', '/industries'].includes(l.to)),
+    links: primaryNav.filter((l) =>
+      ['/services', '/solutions', '/case-studies', '/industries'].includes(l.to),
+    ),
   },
   {
     title: 'Studio',

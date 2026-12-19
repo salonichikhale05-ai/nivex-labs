@@ -10,12 +10,10 @@ import { Reveal } from '../components/motion/Reveal';
 import { Magnetic } from '../components/motion/interactions';
 import { ThreadCanvas } from '../components/motion/ThreadCanvas';
 import { SparkField } from '../components/motion/SparkField';
-import { AgentCore } from '../components/scenes/AgentCore';
-import { TraceCard } from '../components/scenes/TraceCard';
+import NivexAIVisual from '../components/scenes/NivexAIVisual';
 import { Marquee } from '../components/sections/Marquee';
 import { AgentPipeline } from '../components/sections/AgentPipeline';
 import { AgentCarousel } from '../components/sections/AgentCarousel';
-import { UseCaseGrid } from '../components/sections/UseCaseGrid';
 import { CtaBand } from '../components/sections/CtaBand';
 
 const ribbon = [
@@ -29,11 +27,21 @@ const ribbon = [
   'Strategy to production',
 ];
 
+const ribbonSecondary = [
+  'Discover',
+  'Design',
+  'Build',
+  'Ship',
+  'Run',
+  'Improve',
+  'One accountable team',
+];
+
 const pad = (n: number) => String(n).padStart(2, '0');
 
 export default function Home() {
   useSEO({
-    title: 'Software, AI & Automation Under One Roof',
+    title: 'Full-Service Software, AI & Automation Agency',
     description: siteConfig.description,
     path: '/',
   });
@@ -94,16 +102,16 @@ export default function Home() {
           </div>
 
           <div className="hero-visual" data-hero-in style={{ '--i': 2 } as CSSProperties}>
-            <div className="hero-visual-inner">
-              <AgentCore />
-              <TraceCard className="hero-trace" />
+            <div className="hero-visual-inner hero-visual-inner--ai">
+              <NivexAIVisual />
             </div>
           </div>
         </div>
       </section>
 
-      <div className="marquees marquees--single" aria-hidden="true">
+      <div className="marquees marquees--double" aria-hidden="true">
         <Marquee items={ribbon} tone="violet" />
+        <Marquee items={ribbonSecondary} tone="lime" reverse />
       </div>
 
       <section className="section capabilities-section" aria-labelledby="capabilities-title">
@@ -151,31 +159,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section usecases-section section--bg2" aria-labelledby="usecases-title">
-        <div className="wrap">
-          <Topline left="AI Automation / Proven use cases" right="Input → automated workflow → finished output" />
-          <div className="usecases-head">
-            <SectionHead
-              id="usecases-title"
-              eyebrow="AI automation in practice"
-              title={
-                <>
-                  The flows we keep <em>mapping.</em>
-                </>
-              }
-              copy="These are the automations we build most often. Each starts with a real input and ends with work finished — not another dashboard to check."
-            />
-            <Reveal className="usecases-head-link" delay={0.12}>
-              <Link to="/services/ai-automation" className="link-arrow">
-                Explore AI Automation
-                <ArrowUpRight size={15} aria-hidden="true" />
-              </Link>
-            </Reveal>
-          </div>
-          <UseCaseGrid />
-        </div>
-      </section>
-
       <AgentCarousel />
 
       <AgentPipeline />
@@ -189,7 +172,7 @@ export default function Home() {
         }
         copy="A new product, a stubborn workflow, a system that needs modernising — tell us where you're stuck and we'll map a path from idea to production."
         primary={{ label: 'Start a project', to: '/contact' }}
-        secondary={{ label: 'Explore services', to: '/services' }}
+        secondary={{ label: 'See case studies', to: '/case-studies' }}
       />
     </>
   );

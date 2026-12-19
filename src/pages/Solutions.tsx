@@ -27,9 +27,9 @@ const outcomeCards = [
 
 export default function Solutions() {
   useSEO({
-    title: 'Solutions',
+    title: 'AI & Software Solutions by Business Problem',
     description:
-      'Start with the business problem: launch a product, modernise a platform, automate manual work, add AI to your software and put your data to work.',
+      'Software and AI solutions shaped around business problems: launch a product, modernise a platform, automate manual work, add AI to your software and put your data to work.',
     path: '/solutions',
   });
 

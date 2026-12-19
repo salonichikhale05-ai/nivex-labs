@@ -47,9 +47,9 @@ const fitNo = [
 
 export default function About() {
   useSEO({
-    title: 'About',
+    title: 'About Our Software & AI Agency',
     description:
-      'Nivex Labs is a full-service software and AI agency. We design, build and run web products, backend systems, cloud infrastructure, data platforms and AI automations.',
+      'Nivex Labs is a full-service software and AI agency. Meet the team that designs, builds and runs web products, backend systems, cloud infrastructure, data platforms and AI automations.',
     path: '/about',
   });
 

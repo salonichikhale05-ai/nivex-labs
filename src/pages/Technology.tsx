@@ -37,7 +37,7 @@ const principles = [
 
 export default function Technology() {
   useSEO({
-    title: 'Technology',
+    title: 'Software, AI & Cloud Technology Stack',
     description:
       'Our pragmatic, cloud-native engineering stack: frontend, backend, AI and agents, automation, data, AWS infrastructure, CI/CD, security and observability.',
     path: '/technology',

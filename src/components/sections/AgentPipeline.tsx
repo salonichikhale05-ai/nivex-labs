@@ -33,7 +33,6 @@ export function AgentPipeline() {
       const rect = el.getBoundingClientRect();
       const total = Math.max(0, el.offsetHeight - window.innerHeight);
       const p = total > 0 ? clamp(-rect.top / total, 0, 1) : 0;
-      el.style.setProperty('--pipeline-progress', p.toFixed(4));
       setStep(Math.min(count - 1, Math.floor(p * count)));
     };
 
@@ -50,7 +49,6 @@ export function AgentPipeline() {
       if (rafId) cancelAnimationFrame(rafId);
       window.removeEventListener('scroll', onScroll);
       window.removeEventListener('resize', onScroll);
-      el.style.removeProperty('--pipeline-progress');
     };
   }, [scrolly, setStep]);
 
@@ -142,12 +140,6 @@ export function AgentPipeline() {
                       </li>
                     ))}
                   </ol>
-                  <div className="pipeline-rail-foot" aria-hidden="true">
-                    <span className="mono">Progress</span>
-                    <div className="pipeline-progress">
-                      <i />
-                    </div>
-                  </div>
                 </div>
 
                 <div className="pipeline-panel-wrap">

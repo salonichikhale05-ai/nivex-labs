@@ -11,6 +11,7 @@ import Home from './pages/Home';
 const Services = lazy(() => import('./pages/Services'));
 const ServiceDetail = lazy(() => import('./pages/ServiceDetail'));
 const Solutions = lazy(() => import('./pages/Solutions'));
+const CaseStudies = lazy(() => import('./pages/CaseStudies'));
 const Industries = lazy(() => import('./pages/Industries'));
 const Technology = lazy(() => import('./pages/Technology'));
 const About = lazy(() => import('./pages/About'));
@@ -41,6 +42,7 @@ export default function App() {
               <Route path="/services" element={<Services />} />
               <Route path="/services/:slug" element={<ServiceDetail />} />
               <Route path="/solutions" element={<Solutions />} />
+              <Route path="/case-studies" element={<CaseStudies />} />
               <Route path="/industries" element={<Industries />} />
               <Route path="/technology" element={<Technology />} />
               <Route path="/about" element={<About />} />
