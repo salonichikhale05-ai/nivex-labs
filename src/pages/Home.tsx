@@ -10,8 +10,7 @@ import { Reveal } from '../components/motion/Reveal';
 import { Magnetic } from '../components/motion/interactions';
 import { ThreadCanvas } from '../components/motion/ThreadCanvas';
 import { SparkField } from '../components/motion/SparkField';
-import { AgentCore } from '../components/scenes/AgentCore';
-import { TraceCard } from '../components/scenes/TraceCard';
+import NivexAIVisual from '../components/scenes/NivexAIVisual';
 import { Marquee } from '../components/sections/Marquee';
 import { AgentPipeline } from '../components/sections/AgentPipeline';
 import { AgentCarousel } from '../components/sections/AgentCarousel';
@@ -103,9 +102,8 @@ export default function Home() {
           </div>
 
           <div className="hero-visual" data-hero-in style={{ '--i': 2 } as CSSProperties}>
-            <div className="hero-visual-inner">
-              <AgentCore />
-              <TraceCard className="hero-trace" />
+            <div className="hero-visual-inner hero-visual-inner--ai">
+              <NivexAIVisual />
             </div>
           </div>
         </div>
